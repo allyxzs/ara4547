@@ -1,0 +1,10 @@
+name: ara4547
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Party Games Chronicler — party games chronicler with timeline, milestones, notes and retrospective (ARA 4547, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4547:
+    main: src/main.cr
