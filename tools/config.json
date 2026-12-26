@@ -1,0 +1,33 @@
+{
+ "n": 4547,
+ "name": "Party Games Chronicler",
+ "function": "party games chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#c3e88d",
+ "layout": "rail",
+ "port": 45470,
+ "defaults": [
+  42.0,
+  10.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  31.5,
+  3.15,
+  40.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (party game nights)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"46\" r=\"26\" fill=\"#c3e88d\" opacity=\".35\" stroke=\"#c3e88d\" stroke-width=\"6\"/><path d=\"M60 72 l-5 10 h10 Z\" fill=\"#c3e88d\"/><path d=\"M55 82 q6 8 0 16 q-6 8 2 14\" fill=\"none\" stroke=\"#c3e88d\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"30\" r=\"4\" fill=\"#c3e88d\"/><circle cx=\"96\" cy=\"26\" r=\"4\" fill=\"#c3e88d\"/><circle cx=\"100\" cy=\"66\" r=\"4\" fill=\"#c3e88d\"/></svg>"
+}
